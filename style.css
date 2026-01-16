@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #1e293b);
+  color: #e5e7eb;
+  min-height: 100vh;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 2rem;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 1rem;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+button {
+  background: #22d3ee;
+  border: none;
+  padding: 0.8rem 1.8rem;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #06b6d4;
+}
+
+.toggle span {
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.result-panel {
+  margin-top: 2rem;
+  background: #020617;
+  padding: 1.5rem;
+  border-radius: 15px;
+}
+
+#status {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.true { color: #22c55e; }
+.false { color: #ef4444; }
+.uncertain { color: #facc15; }
+
+#confidence, #reasoning {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+}
+
+.history-panel {
+  margin-top: 2rem;
+}
+
+.history-panel ul {
+  list-style: none;
+  padding: 0;
+}
+
+.history-panel li {
+  background: #020617;
+  margin-bottom: 0.6rem;
+  padding: 0.6rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #94a3b8;
+}
