@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI News Fact Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🧠 AI News Fact Checker</h1>
+    <p>Verify news using AI + trusted sources</p>
+  </header>
+
+  <main>
+    <section class="input-panel">
+      <textarea id="newsInput" placeholder="Enter a news claim to verify..."></textarea>
+
+      <div class="controls">
+        <button id="checkBtn">🔍 Check Fact</button>
+        <label class="toggle">
+          <input type="checkbox" id="mockToggle" checked>
+          <span>Mock Mode</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="result-panel">
+      <div id="status"></div>
+      <div id="confidence"></div>
+      <div id="reasoning"></div>
+    </section>
+
+    <section class="history-panel">
+      <h3>📜 Verification History</h3>
+      <ul id="history"></ul>
+    </section>
+  </main>
+
+  <footer>
+    AI Fact Checker • Frontend Demo
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
